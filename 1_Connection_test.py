@@ -3,7 +3,7 @@ import snowflake.snowpark.functions
 from snowflake.snowpark import Session
 from snowflake.snowpark.functions import col
 
-connection_parameters = {"account":"axvaikb-ez14417",
+connection_parameters = {"account":"hdfmllg-qg37171",
 "user":"kbrahmendra",
 "password": "UdemySnowflake@2026",
 "role":"ACCOUNTADMIN",
